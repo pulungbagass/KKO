@@ -33,9 +33,15 @@ Website ini dikembangkan khusus untuk kebutuhan internal Kelompok Kerja Operator
 
 `php artisan setup:admin`
 
-3. Untuk publish frontend (production build), jalankan:
+3. Untuk pengembangam / developer cukup , jalankan :
+
+`npm run dev` 
+
+4. Untuk publish frontend (production build), jalankan:
 
 `npm run build`
+
+
 
 
 
