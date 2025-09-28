@@ -1,0 +1,44 @@
+/* -------------------- start scroll bar ----------------------*/
+/* Custom scrollbar untuk elemen dengan overflow */
+::-webkit-scrollbar {
+  width: 6px; /* scrollbar tipis */
+}
+
+/* Hilangkan background track */
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Warna pointer scrollbar */
+::-webkit-scrollbar-thumb {
+  background-color: #ccf6ff; /* cyan terang mendekati putih */
+  border-radius: 3px;
+}
+
+/* Hover: sedikit lebih gelap */
+::-webkit-scrollbar-thumb:hover {
+  background-color: #aee4f2;
+}
+
+/* Firefox support */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #ccf6ff transparent;
+}
+
+/* resources/css/app.css atau global style */
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.hide-scrollbar {
+    -ms-overflow-style: none;  /* IE & Edge */
+    scrollbar-width: none;     /* Firefox */
+}
+
+/* ---------------------- end of scrolebar --------------- */
+
+[x-cloak] {
+    display: none !important;
+}
+
+
